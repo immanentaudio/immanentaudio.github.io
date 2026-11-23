@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-13T15:29:57Z",
+  "updated": "2026-11-23T19:19:41Z",
   "ratings": {
     "spectral-agent": {
       "count": 1,
       "average": 5.0
     },
     "synth": {
-      "count": 18,
+      "count": 19,
       "average": 4.9
     },
     "de-esser": {
@@ -19,6 +19,17 @@
     }
   },
   "reviews": [
+    {
+      "id": "EV6MwSNc-AHiC6qOy6SRgQ==",
+      "source": "gumroad",
+      "product": "synth",
+      "product_name": "IA Synth",
+      "rating": 5,
+      "message": "Thanx!",
+      "response": null,
+      "date": "2026-11-23T05:59:32Z",
+      "url": "https://immanentaudio.gumroad.com/l/siqlqg"
+    },
     {
       "id": "4xNc9k4bZSclhdwpIjbprA==",
       "source": "gumroad",

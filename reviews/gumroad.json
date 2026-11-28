@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T19:19:41Z",
+  "updated": "2026-11-28T16:15:32Z",
   "ratings": {
     "spectral-agent": {
       "count": 1,
@@ -10,12 +10,12 @@
       "average": 4.9
     },
     "de-esser": {
-      "count": 60,
+      "count": 61,
       "average": 4.9
     },
     "harmonic-saturator": {
-      "count": 7,
-      "average": 4.7
+      "count": 8,
+      "average": 4.8
     }
   },
   "reviews": [
